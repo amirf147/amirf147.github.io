@@ -79,9 +79,11 @@
                             <span class="tag-prefix" aria-hidden="true">// 01</span> <span data-i18n="index.nav_section01">Passion Projects</span> <span class="arrow" aria-hidden="true">▾</span>
                         </a>
                         <div class="dropdown-menu">
+                            <a href="#item-apex-hse" data-i18n="index.nav_item_apex_hse">Apex Maritime HSE Intelligence</a>
                             <a href="#item-adce" data-i18n="index.nav_item_adce">Active Desktop Context Engine (ADCE)</a>
                             <a href="#item-caster-os" data-i18n="index.nav_item_caster_os">Caster Voice OS (Overview)</a>
                             <a href="./timeline.html" data-i18n="index.nav_item_timeline">Interactive Evolution Timeline ↗</a>
+                            <a href="https://github.com/amirf147/apex-marine-hse-intelligence" target="_blank"><span data-i18n="index.nav_item_apex_hse_github">Apex Maritime HSE GitHub ↗</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a>
                             <a href="https://github.com/Amirf147/active-desktop-context-engine" target="_blank"><span data-i18n="index.nav_item_adce_github">ADCE GitHub ↗</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a>
                             <a href="https://github.com/amirf147/caster-user-directory-and-notes" target="_blank"><span data-i18n="index.nav_item_caster_github">Caster Voice OS GitHub ↗</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a>
                         </div>
@@ -177,16 +179,83 @@
                 <div class="item-nav-bar" style="margin-top: 24px;">
                     <span></span>
                     <a href="#top" class="nav-btn"><span data-i18n="global.back_to_top">↑ Back to Top</span> <span class="kbd">t</span></a>
-                    <a href="#item-adce" class="nav-btn"><span data-i18n="global.next_entry">Next Entry</span> <span aria-hidden="true">→</span> <span class="kbd">n</span></a>
+                    <a href="#item-apex-hse" class="nav-btn"><span data-i18n="global.next_entry">Next Entry</span> <span aria-hidden="true">→</span> <span class="kbd">n</span></a>
                 </div>
             </section>
 
-            <!-- Section 01: Passion Projects (ADCE & Caster Voice OS) -->
+            <!-- Section 01: Passion Projects (Apex HSE, ADCE & Caster Voice OS) -->
             <section id="caster-voice-os" aria-labelledby="caster-voice-os-title">
                 <h2 id="caster-voice-os-title" class="section-header" tabindex="-1">
                     <span class="section-num" aria-hidden="true">// 01</span> <span data-i18n="index.section01_title">Passion Projects</span>
                 </h2>
                 <ul class="project-list">
+                    <li id="item-apex-hse" class="project-item navigable-item" tabindex="-1">
+                        <div class="project-title-row">
+                            <h3 class="project-title"><a href="https://github.com/amirf147/apex-marine-hse-intelligence" target="_blank"><span data-i18n="index.apex_hse_title">Apex Maritime HSE Intelligence - Multi-Agent Safety Intake, SOP Compliance RAG, &amp; Formula-Safe Excel Automation</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a></h3>
+                            <span class="status-tag status-live" data-i18n="index.apex_hse_status">Active / Verified (71 Automated Tests, Apache-2.0)</span>
+                        </div>
+                        <div class="tech-pill-cluster">
+                            <span class="tech-pill tech-pill-category">.NET 10 (C#)</span>
+                            <span class="tech-pill tech-pill-category">Python 3.11+</span>
+                            <span class="tech-pill tech-pill-sys">ClosedXML / openpyxl</span>
+                            <span class="tech-pill tech-pill-ai">Microsoft Agent Framework</span>
+                            <span class="tech-pill tech-pill-ai">Semantic Kernel</span>
+                            <span class="tech-pill tech-pill-ai">ISO 45001 SOP RAG</span>
+                            <span class="tech-pill tech-pill-sys">Azure Functions / Bicep</span>
+                        </div>
+                        <p class="description" data-i18n="index.apex_hse_desc">Dual-runtime (.NET 10 and Python) enterprise safety automation platform for shipyard outfitting compliance. Converts unstructured field observations into ISO 45001 and Finnish statutory-cited KPI updates across 25 subcontractor Excel tabs without corrupting locked calculation formulas.</p>
+                        <ul class="project-features">
+                            <li data-i18n-html="index.apex_hse_f1"><strong>Formula-Preserving Workbook Engine:</strong> Declarative JSON template schemas drive ClosedXML (C#) and openpyxl (Python) mutations across 25 subcontractor sheets while locking protected formula columns (<code>N</code>, <code>R</code>, <code>Z</code> through <code>AD</code>).</li>
+                            <li data-i18n-html="index.apex_hse_f2"><strong>Statutory Compliance RAG &amp; HITL Gate:</strong> Retrieves governing clauses from corporate SOP manuals (<code>APEX-SOP-001</code>, <code>APEX-SOP-002</code>, <code>APEX-HSEP-003</code>) and enforces a Human-in-the-Loop supervisor sign-off before committing workbook writes.</li>
+                            <li data-i18n-html="index.apex_hse_f3"><strong>Dual-Mode Field Supervisor Console:</strong> Offline-first browser cockpit supporting structured form intake, voice dictation, conversational triage chat, supervisor shift binding, and live Excel formula mirroring.</li>
+                            <li data-i18n-html="index.apex_hse_f4"><strong>Cryptographic Auditability:</strong> Emits verifiable SHA-256 checksum receipts for every workbook mutation alongside modular Azure Bicep IaC and automated CI safety gates (45 xUnit + 26 pytest tests).</li>
+                        </ul>
+                        <div class="evidence-box">
+                            <div style="margin-bottom: 14px;">
+                                <a class="screenshot-link" href="https://github.com/amirf147/apex-marine-hse-intelligence" target="_blank"
+                                    aria-label="View Apex Maritime HSE Intelligence full dashboard preview (opens in a new tab)">
+                                    <img class="screenshot" src="./apex-hse-dashboard-full.png"
+                                        alt="Full-page view of the Apex Maritime HSE Intelligence console showing executed multi-agent compliance steps, Gate 2 supervisor sign-off, live Excel mirror with Sub 2!S14 updated, and SHA-256 audit receipt."
+                                        width="900" data-i18n-attr="alt:index.apex_hse_img1_alt">
+                                </a>
+                                <div style="font-size: 0.82rem; color: var(--subtitle-color); margin-top: 4px; font-weight: 600;">
+                                    <span aria-hidden="true">▸ </span><span data-i18n="index.apex_hse_img1_caption">Full-Page Pipeline Execution, Formula-Protected Excel Mirror, &amp; SHA-256 Audit Receipt</span>
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 12px;">
+                                <div style="flex: 1 1 360px; max-width: 100%;">
+                                    <a class="screenshot-link" href="https://github.com/amirf147/apex-marine-hse-intelligence" target="_blank"
+                                        aria-label="View Conversational HSE Intake Interviewer preview (opens in a new tab)">
+                                        <img class="screenshot" src="./apex-hse-chat-interviewer.png"
+                                            alt="Conversational HSE Intake Interviewer guiding a field supervisor through APEX-SOP-001 Section 4.3.5 compliance checks with quick-reply options."
+                                            width="600" data-i18n-attr="alt:index.apex_hse_img2_alt">
+                                    </a>
+                                    <div style="font-size: 0.82rem; color: var(--subtitle-color); margin-top: 4px; font-weight: 600;">
+                                        <span aria-hidden="true">▸ </span><span data-i18n="index.apex_hse_img2_caption">Conversational HSE Intake Interviewer with SOP Guardrails</span>
+                                    </div>
+                                </div>
+                                <div style="flex: 1 1 360px; max-width: 100%;">
+                                    <a class="screenshot-link" href="https://github.com/amirf147/apex-marine-hse-intelligence" target="_blank"
+                                        aria-label="View Shipyard Supervisor Shift Context modal preview (opens in a new tab)">
+                                        <img class="screenshot" src="./apex-hse-shift-modal.png"
+                                            alt="Shipyard Supervisor Sign-In and Shift Context modal binding active supervisor identity, subcontractor Excel sheet, vessel compartment, and shift timetable."
+                                            width="600" data-i18n-attr="alt:index.apex_hse_img3_alt">
+                                    </a>
+                                    <div style="font-size: 0.82rem; color: var(--subtitle-color); margin-top: 4px; font-weight: 600;">
+                                        <span aria-hidden="true">▸ </span><span data-i18n="index.apex_hse_img3_caption">Supervisor Shift Context &amp; Subcontractor Trade Binding Modal</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <a class="evidence-link" href="https://github.com/amirf147/apex-marine-hse-intelligence" target="_blank" style="margin-right: 15px;"><span aria-hidden="true">→ </span><span data-i18n="index.apex_hse_link_repo">View GitHub Repository</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a>
+                            <a class="evidence-link" href="https://github.com/amirf147/apex-marine-hse-intelligence/tree/main/docs" target="_blank"><span aria-hidden="true">→ </span><span data-i18n="index.apex_hse_link_docs">View SOP Corpus &amp; Documentation</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a>
+                        </div>
+                        <div class="item-nav-bar">
+                            <a href="#recent-commits-section" class="nav-btn"><span aria-hidden="true">← </span><span data-i18n="global.prev_entry">Prev Entry</span> <span class="kbd">p</span></a>
+                            <a href="#top" class="nav-btn"><span data-i18n="global.back_to_top">↑ Back to Top</span> <span class="kbd">t</span></a>
+                            <a href="#item-adce" class="nav-btn"><span data-i18n="global.next_entry">Next Entry</span> <span aria-hidden="true">→</span> <span class="kbd">n</span></a>
+                        </div>
+                    </li>
+
                     <li id="item-adce" class="project-item navigable-item" tabindex="-1">
                         <div class="project-title-row">
                             <h3 class="project-title"><a href="https://github.com/Amirf147/active-desktop-context-engine" target="_blank"><span data-i18n="index.adce_title">Active Desktop Context Engine (ADCE) - Local Context Graph &amp; MCP Provider for AI &amp; Voice</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a></h3>
@@ -240,7 +309,7 @@
                             <a class="evidence-link" href="https://github.com/Amirf147/active-desktop-context-engine/blob/master/docs/benchmarks/001_micro_spike_1_flaui_telemetry.md" target="_blank"><span aria-hidden="true">→ </span><span data-i18n="index.adce_link_benchmarks">View Empirical Telemetry Benchmarks</span><span class="sr-only" data-i18n="global.opens_new_tab"> (opens in a new tab)</span></a>
                         </div>
                         <div class="item-nav-bar">
-                            <a href="#recent-commits-section" class="nav-btn"><span aria-hidden="true">← </span><span data-i18n="global.prev_entry">Prev Entry</span> <span class="kbd">p</span></a>
+                            <a href="#item-apex-hse" class="nav-btn"><span aria-hidden="true">← </span><span data-i18n="global.prev_entry">Prev Entry</span> <span class="kbd">p</span></a>
                             <a href="#top" class="nav-btn"><span data-i18n="global.back_to_top">↑ Back to Top</span> <span class="kbd">t</span></a>
                             <a href="#item-taskbar-hud" class="nav-btn"><span data-i18n="global.next_entry">Next Entry</span> <span aria-hidden="true">→</span> <span class="kbd">n</span></a>
                         </div>
